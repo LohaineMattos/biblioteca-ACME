@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca ACME - Locações</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Biblioteca ACME</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Livros</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2 id="titulo-locacoes">Registros de Locações</h2>
+
+        <div class="filtro-barra">
+            <input type="text" id="filtro" placeholder="Filtrar Locações">
+            <button onclick="filtrar()">Filtrar</button>
+            <button onclick="abrirLivros()">Livros</button>
+        </div>
+
+        <table id="tabela-locacoes">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Livro</th>
+                    <th>Leitor</th>
+                    <th>CPF</th>
+                    <th>Data Locação</th>
+                    <th>Data Devolução</th>
+                    <th>Status</th>
+                    <th>Ação</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Conteúdo gerado via JavaScript -->
+            </tbody>
+        </table>
+
+    </main>
+
+    <script src="script/script.js"></script>
+    <script src="script/locacoes.js"></script>
+</body>
+<footer> By Lohaine Mattos </footer>
+</html>
